@@ -1,0 +1,13 @@
+<!doctype html>
+<html lang="zh-Hant"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Dino 實機轉換驗收</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#151218;color:#f1edf4;font:15px/1.5 system-ui,sans-serif}main{height:100vh;display:flex;flex-direction:column}header{padding:.65rem 1rem}h1{font-size:1.2rem;margin:0}p{margin:.3rem 0}strong{color:#ddbdff}button{font:inherit;border:1px solid #8265a1;border-radius:5px;background:#35283e;color:white;padding:.35rem .65rem;margin:.25rem .35rem .2rem 0;cursor:pointer}button:disabled{opacity:.5;cursor:default}iframe{flex:1;min-height:55vh;width:100%;border:0;border-top:1px solid #51415e}
+</style></head>
+<body><main><header>
+<h1>Dino 實機轉換驗收</h1>
+<p>開始後，在下方的 Studio 選取 Dino／Chromium T-Rex，點選「Use in Studio」並送出新提示。選擇沿牆奔跑、自動轉過牆角、保留原作風格，再按「Generate first version」。模型服務依帳戶用量收費。</p>
+<button id="start">開始記錄並開啟 Studio</button><button id="download" disabled>下載驗收紀錄</button><button id="play" disabled>我已實玩並確認跨牆、跳躍和蹲伏判定</button>
+<p><strong id="status" role="status">尚未開始。</strong></p>
+</header><iframe id="studio" title="本機 CubiEngine Studio" hidden></iframe></main>
+<script type="module" src="./dino-live.js"></script></body></html>

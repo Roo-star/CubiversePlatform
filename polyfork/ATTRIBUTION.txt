@@ -1,0 +1,13 @@
+CubiBox Polyfork models
+
+CC BY 4.0: https://creativecommons.org/licenses/by/4.0/
+Original creator: Polyfork (https://polyfork.dev/)
+Changes by CubiBox: normalized scale and origin. Games can further scale or recolor the models.
+
+Wedge Coupe by Polyfork (https://polyfork.dev/asset/wedge-coupe-80s-9f8b5e), CC BY 4.0
+Hover Cargo Skiff by Polyfork (https://polyfork.dev/asset/hover-cargo-skiff-cb5a8f), CC BY 4.0
+Two-Lane Street Tile by Polyfork (https://polyfork.dev/asset/two-lane-street-tile-8d1c14), CC BY 4.0
+Arc Street Lamp by Polyfork (https://polyfork.dev/asset/arc-street-lamp-bd9eab), CC BY 4.0
+Composite Supply Crate by Polyfork (https://polyfork.dev/asset/composite-supply-crate-1547cb), CC BY 4.0
+Traffic Signal Gantry by Polyfork (https://polyfork.dev/asset/traffic-signal-gantry-e02176), CC BY 4.0
+Police Barricade by Polyfork (https://polyfork.dev/asset/police-barricade-0bbf37), CC BY 4.0

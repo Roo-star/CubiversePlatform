@@ -1,0 +1,1 @@
+Cubiverse offline player. Upstream credit and licenses are included. Cubiverse removes the parent collection links, site registration and analytics from the embedded player where applicable. The source snapshots retain the original gameplay files.
