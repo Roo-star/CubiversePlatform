@@ -1,7 +1,14 @@
 CUBIVERSE CLASSIC GAME COVERS
 
 Cover images are resized and composed for the Library.
-The BASIC titles, Floppy Bird, the 0h puzzles, Mines and Solo use original Cubiverse editorial illustrations of their mechanics.
+The BASIC titles, the 0h puzzles, Mines and Solo include Cubiverse illustrations of their mechanics. The library uses the bundled Floppy Bird thumbnail and Elevator Saga screenshot when available.
+Cubiverse Originals use captures from the bundled Originals Arcade.
+The following boards were captured from their playable editions for the library.
+https://code.jiangshu.ai/playbox/games/feixingqi/
+https://code.jiangshu.ai/playbox/games/tiaoqi/
+https://www.crosswordcreator.org/daily-crossword/
+Coil title screen by Hakim El Hattab
+https://hakim.se/coil/
 
 2048
 Played in local Edge from the original browser project.

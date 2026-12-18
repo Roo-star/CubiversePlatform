@@ -6,29 +6,27 @@
   <meta name="theme-color" content="#121115">
   <title>Cubiverse · A new side of play</title>
   <link rel="icon" href="./favicon.svg">
-  <script type="module" crossorigin src="./assets/studio-nCD8GqrU.js"></script>
-  <link rel="modulepreload" crossorigin href="./assets/preload-helper-DMGCcr4D.js">
-  <link rel="modulepreload" crossorigin href="./assets/three-CXivr22E.js">
+  <script type="module" crossorigin src="./assets/studio-DS729HcY.js"></script>
+  <link rel="modulepreload" crossorigin href="./assets/three-Do0h_h13.js">
+  <link rel="modulepreload" crossorigin href="./assets/native-C6Ck7OwI.js">
   <link rel="modulepreload" crossorigin href="./assets/surface-board-D4rCD4OH.js">
-  <link rel="modulepreload" crossorigin href="./assets/cubitool-assets-B4v9deTh.js">
-  <link rel="modulepreload" crossorigin href="./assets/survival-view-BpddFyit.js">
-  <link rel="modulepreload" crossorigin href="./assets/mine-neighborhood-DkFKDYSC.js">
-  <link rel="modulepreload" crossorigin href="./assets/2048-B7c4WAa9.js">
-  <link rel="modulepreload" crossorigin href="./assets/creation-session-BwVGR4PY.js">
-  <link rel="modulepreload" crossorigin href="./assets/native-t4pEsJ-c.js">
   <link rel="modulepreload" crossorigin href="./assets/tictactoe-7YFINF5d.js">
-  <link rel="stylesheet" crossorigin href="./assets/survival-view-9CR9iSgx.css">
+  <link rel="modulepreload" crossorigin href="./assets/2048-B7c4WAa9.js">
+  <link rel="modulepreload" crossorigin href="./assets/creation-session-Beyo5Jpi.js">
+  <link rel="modulepreload" crossorigin href="./assets/play-twist-DNJ8L0fc.js">
+  <link rel="modulepreload" crossorigin href="./assets/tetris-BZZCP6gJ.js">
   <link rel="stylesheet" crossorigin href="./assets/creation-session-DAnDnyrk.css">
-  <link rel="stylesheet" crossorigin href="./assets/native-DcVHXhj5.css">
-  <link rel="stylesheet" crossorigin href="./assets/studio-BjDdsGVe.css">
+  <link rel="stylesheet" crossorigin href="./assets/play-twist-DcVHXhj5.css">
+  <link rel="stylesheet" crossorigin href="./assets/studio-4fR3GtH9.css">
 </head>
 <body>
   <header class="studio-header" id="studio-header">
     <div class="platform-wrap platform-nav">
       <a class="studio-brand" href="/" data-route="home"><img src="./brand/cubiverse-wordmark-light.svg" width="175" alt="Cubiverse"></a>
       <a href="/workbench" data-route="workbench" class="platform-action nav-workbench"><img src="./studio-design/cube.svg" width="16" height="16" alt="">Workbench</a>
-      <nav aria-label="Platform"><a href="/" data-route="home" aria-current="page">Home</a><a href="/cubigames" data-route="cubigames">CubiGames</a><a href="/explore-games" data-route="explore">Explore Games</a><a href="/community" data-route="community">Community</a></nav>
+      <nav aria-label="Platform"><a href="/" data-route="home" aria-current="page">Home</a><a href="/cubigames" data-route="cubigames">CubiGames</a><a href="/explore-games" data-route="explore">Explore Games</a><a href="/community" data-route="community">Community</a><a href="/store" data-route="store">CubiBox Store</a></nav>
       <a href="/studio" data-route="studio" class="studio-primary platform-action nav-studio-callout">Open CubiEngine Studio <img src="./studio-design/send.svg" width="16" height="16" alt=""></a>
+      <button type="button" id="hub-account" aria-label="Sign in">Sign in</button>
     </div>
   </header>
   <main id="platform-home" class="platform-page studio-home" data-page="home" aria-labelledby="platform-title">
@@ -39,6 +37,7 @@
     <section id="home-composer-slot" class="platform-wrap home-composer-slot" aria-labelledby="composer-title"></section>
     <section id="platform-recent" class="platform-wrap platform-recent" aria-labelledby="platform-recent-title" hidden><div class="collection-head"><h2 id="platform-recent-title">Play again</h2></div><div id="platform-recent-games" class="platform-recent-games"></div></section>
     <section class="platform-collection platform-wrap" aria-labelledby="featured-title"><div class="collection-head featured-head"><div><span class="platform-kicker">Featured CubiGames</span><h2 id="featured-title">Pick a world.</h2></div><a class="platform-action studio-play" href="/cubigames" data-route="cubigames">View all games <span aria-hidden="true">↗</span></a></div><div id="featured-games" class="platform-games"></div></section>
+    <section class="platform-wrap hub hub-home"><div class="hub-row"><h2>Community games</h2><a class="hub-btn" href="/community" data-route="community">View all ↗</a></div><div id="hub-home"></div></section>
     <section id="play-twist" class="platform-wrap platform-twist twist-section" aria-labelledby="twist-title">
       <div class="collection-head featured-head"><div><h2 id="twist-title">Play Twist</h2><p class="page-intro">Play the original 3D Tic-Tac-Toe or try six variations on its rules.</p></div><svg class="twist-symbol" viewBox="0 0 56 56" aria-hidden="true"><path d="M9 20C15 5 40 5 46 23M37 17l10 7 3-12M47 36C41 51 16 51 10 33M19 39 9 32 6 44" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
       <div id="twist-entry"></div>
@@ -53,7 +52,7 @@
 
   <main id="studio-home" class="platform-page studio-section" data-page="studio" aria-labelledby="composer-title" hidden><div id="studio-composer-slot"><div class="studio-composer" id="shared-composer">
       <div class="composer-product"><span class="composer-mark"><img src="./studio-design/studio.svg" width="13" height="13" alt=""></span>CubiEngine Studio</div>
-      <h2 id="composer-title">Start with an idea</h2>
+      <div class="composer-title-row"><h2 id="composer-title">Start with an idea</h2><button class="studio-project-link" type="button" data-dialog="projects"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true"><path d="M2 18V6q0-2 2-2h6l3 3h7q2 0 2 2v9q0 2-2 2H4q-2 0-2-2Z"/><path d="M2 10h20"/></svg>My Projects</button></div>
       <form id="home-form" class="composer-card">
         <svg class="composer-progress" aria-hidden="true"><rect x="1.5" y="1.5" rx="12" pathLength="100" id="build-outline"/></svg>
         <label class="sr-only" for="home-prompt">Describe your game</label>
@@ -95,7 +94,7 @@
         <p class="studio-feedback" id="source-review-feedback" role="status"></p>
         <button type="button" id="export-source-review">Export review JSON</button>
       </section>
-      <div class="asset-lab-actions"><button type="button" id="asset-lab-open" aria-expanded="false" aria-controls="asset-lab">Create a 3D asset</button><button type="button" id="open-tripo-settings" aria-haspopup="dialog" aria-controls="tripo-settings">Tripo API key</button><a class="composer-link" href="./studio-demo.html">Play the handcrafted 3D demo ↗</a></div>
+      <div class="asset-lab-actions"><button type="button" id="asset-lab-open" aria-expanded="false" aria-controls="asset-lab">Create a 3D asset</button><button type="button" id="open-tripo-settings" aria-haspopup="dialog" aria-controls="tripo-settings">Tripo API key</button></div>
       <section class="composer-card source-review" id="asset-lab" hidden aria-labelledby="asset-lab-title">
         <h3 id="asset-lab-title">Create a 3D asset</h3>
         <form id="asset-plan-form">
@@ -128,21 +127,42 @@
       </section>
       <div class="composer-samples" id="composer-samples" role="group" aria-label="Suggested prompts"></div>
     <div class="studio-draft-entry" aria-label="Projects">
-      <button type="button" data-dialog="projects">My Projects</button>
       <button type="button" id="creation-folded">Open folded 0h h1</button>
       <button type="button" id="creation-starter">Open 3D Tic-Tac-Toe</button>
-      <button type="button" id="open-sample">Classic sample</button>
       <button type="button" id="open-draft" hidden>Resume your draft</button>
     </div></div></div>
-    <section class="platform-wrap studio-shelf" aria-labelledby="studio-gallery-title"><div class="collection-head"><div><h2 id="studio-gallery-title">Made in Studio</h2><p class="page-intro">Play a project or make a version of your own.</p></div><a class="platform-action" href="/community" data-route="community">Community ↗</a></div><div class="library-grid" id="studio-projects"></div></section>
+    <section class="platform-wrap studio-shelf" aria-labelledby="studio-gallery-title"><div class="collection-head"><div><h2 id="studio-gallery-title">Made in Studio</h2><p class="page-intro">Explore games published by the Cubiverse community.</p></div><div class="shelf-controls"><a class="platform-action" href="/community" data-route="community">Community ↗</a><button type="button" data-shelf="-1" aria-label="Previous community games">←</button><button type="button" data-shelf="1" aria-label="More community games">→</button></div></div><div class="hub" id="studio-projects"></div></section>
     <section class="platform-wrap studio-shelf" aria-labelledby="studio-sources-title"><div class="collection-head"><div><h2 id="studio-sources-title">Start from a game</h2><p class="page-intro">Play open-source originals or build a rule variant of a supported game.</p></div><a class="platform-action" href="/explore-games" data-route="explore">Explore Games ↗</a></div><div class="library-grid" id="studio-sources"></div></section>
-    <section class="platform-wrap spatial-guide" aria-labelledby="spatial-guide-title"><div class="spatial-guide-head"><span class="platform-kicker">How spatial conversion works</span><h2 id="spatial-guide-title">Make space part of the rules.</h2></div><picture><img src="./studio-design/spatial-lift.png" width="2172" height="724" loading="lazy" alt="A flat maze opens into an exploded assembly, then becomes a playable spatial route with glowing ramps and a lime ball."></picture><ol><li><strong>Find the rule that matters</strong><p>Keep the core challenge that makes the original game worth playing.</p></li><li><strong>Give space a job</strong><p>Use depth, direction, surfaces or elevation to change the player’s decisions.</p></li><li><strong>Test the new decisions</strong><p>Open the build, check how it plays and adjust it in Workbench.</p></li></ol></section>
-    <section class="platform-wrap studio-desktop" aria-labelledby="desktop-title"><img src="./studio-design/cubeengine-windows.png" width="1000" height="630" loading="lazy" alt="CubeEngine desktop spatial puzzle preview"><div><span class="platform-kicker">Windows x64 · Prototype v0.1.0</span><h2 id="desktop-title">CubeEngine for Windows</h2><p class="page-intro">A standalone desktop tool for experimenting with spatial game conversion and previewing builds locally.</p><a class="platform-action studio-play" href="/downloads/cubeengine-windows.zip" download>Download for Windows ↓</a></div></section>
+    <section class="platform-wrap spatial-guide" aria-labelledby="spatial-guide-title">
+      <div class="spatial-guide-head">
+        <span class="platform-kicker">CubiGames · Tetris</span>
+        <h2 id="spatial-guide-title">Make space part of the rules.</h2>
+        <p>The blocks still fall down Y. Add depth and you can move them forward and back along Z.</p>
+      </div>
+      <ol id="spatial-steps">
+        <li><strong>2D · One plane</strong><p>Slide left or right along X. Every block lands in the same plane.</p></li>
+        <li><strong>3D · Six depths</strong><p>Move the purple T between six vertical planes. Its shadow shows where it will land.</p></li>
+        <li><strong>Top view · X and Z</strong><p>Complete a line in either direction. One drop can clear two intersecting lines.</p></li>
+      </ol>
+      <div class="depth-demo">
+        <div class="depth-pick" role="group" aria-label="Move the falling block along Z">
+          <span>Z depth</span>
+          <button type="button" data-depth="1">1</button><button type="button" data-depth="2">2</button><button type="button" data-depth="3">3</button><button type="button" data-depth="4">4</button><button type="button" data-depth="5">5</button><button type="button" data-depth="6">6</button>
+        </div>
+        <button type="button" class="studio-primary" id="depth-drop">Drop block ↓</button>
+        <output id="depth-result" aria-live="polite"></output>
+        <a id="guide-tetris" class="platform-action">Play Tetris ↗</a>
+      </div>
+    </section>
+    <section class="platform-wrap studio-desktop" aria-labelledby="desktop-title">
+      <figure><a href="./studio-design/workbench-windows-current.png?v=alpha11" target="_blank" rel="noopener"><img src="./studio-design/workbench-windows-current.png?v=alpha11" width="1540" height="940" loading="lazy" alt="CubeEngine Workbench V2 Alpha v1.1 on Windows showing a 3 × 3 × 4 board in Spatial Editor and the target revision review"></a><figcaption>Spatial Editor · Tic-Tac-Toe · View full screenshot ↗</figcaption></figure>
+      <div><span class="platform-kicker">Workbench V2 · Alpha v1.1</span><h2 id="desktop-title">CubeEngine for Windows</h2><p class="page-intro">Open a game, adjust its X, Y and Z dimensions in Spatial Editor, then review the new board before running it in Simulator.</p><a id="desktop-download" class="platform-action studio-play" href="/downloads/cubeengine-windows.zip" download>Download Windows prototype v0.1.0 ↓</a></div>
+    </section>
     </main>
 
     <main id="cubi-games" class="platform-page platform-collection platform-wrap" data-page="cubigames" aria-labelledby="collection-title" hidden>
       <div class="collection-head"><div><h1 id="collection-title">CubiGames</h1><p class="page-intro">Play the original Cubiverse 3D games.</p></div><output id="platform-count" aria-label="Number of games">10</output></div>
-      <section id="cubi-player" class="library-player" aria-labelledby="cubi-player-title" hidden><div class="library-player-heading"><div><h2 id="cubi-player-title" tabindex="-1"></h2><p>Original Cubiverse spatial edition</p></div><a class="platform-action" href="/cubigames" id="cubi-close-game">Back to games</a></div><div class="library-game-host" id="cubi-game-host"></div><div class="library-player-actions"><button id="cubi-fullscreen" type="button">Fullscreen</button><button id="cubi-reload" type="button">Reload game</button><button id="cubi-remix" type="button">Remix in Studio</button></div></section>
+      <section id="cubi-player" class="library-player" aria-labelledby="cubi-player-title" hidden><div class="library-player-heading"><div><h2 id="cubi-player-title" tabindex="-1"></h2><p>Original Cubiverse spatial edition</p></div><div class="cubi-tools"><button type="button" id="cubi-dimensions" disabled>XYZ · Board size</button><a class="platform-action" href="/cubigames" id="cubi-close-game">Back to games</a></div></div><div class="library-game-host" id="cubi-game-host"></div><div class="library-player-actions"><button id="cubi-fullscreen" type="button">Fullscreen</button><button id="cubi-reload" type="button">Reload game</button><button id="cubi-remix" type="button">Play Twist ↗</button></div></section>
       <div class="platform-filterbar"><div id="platform-filters" class="platform-filters" role="group" aria-label="Filter games"><button type="button" data-game-filter="all" aria-pressed="true">All</button><button type="button" data-game-filter="arcade" aria-pressed="false">Arcade</button><button type="button" data-game-filter="puzzle" aria-pressed="false">Puzzles</button><button type="button" data-game-filter="strategy" aria-pressed="false">Strategy</button><button type="button" data-game-filter="favorites" aria-pressed="false">Saved</button></div><label class="platform-search"><img src="./studio-design/search.svg" alt="" width="20" height="20"><input id="platform-search" type="search" placeholder="Find a game" aria-label="Find a game" autocomplete="off"></label></div>
       <div id="platform-games" class="platform-games"></div><p id="platform-games-empty" class="studio-feedback" hidden>No games match this selection.</p>
     </main>
@@ -165,10 +185,8 @@
       <button id="library-more" type="button" hidden>Show more games</button>
     </main>
 
-    <main id="community" class="platform-page" data-page="community" aria-labelledby="community-title" hidden>
-      <section class="platform-community"><div class="platform-wrap community-inner"><div><h1 id="community-title">Community</h1><div class="platform-display"><img src="./studio-design/headline-1.svg" width="500" height="100" alt="Remix a world."></div><p>Play a project or make a version of your own.</p></div><img class="community-glyph" src="./studio-design/community.svg" width="215" height="215" alt=""></div></section>
-      <section class="platform-wrap community-project-list" aria-label="Community games"><div id="community-projects" class="library-grid"></div><p id="community-feedback" class="studio-feedback" role="status"></p></section>
-    </main>
+  <main id="community" class="platform-page platform-wrap hub hub-page" data-page="community" aria-label="Community" hidden></main>
+  <main id="store" class="platform-page platform-wrap hub hub-page" data-page="store" aria-label="CubiBox Store" hidden></main>
 
   <section id="creation-brief" aria-label="Game brief" hidden></section>
   <section id="creation-workbench" aria-label="CubiEngine Workbench" hidden></section>
@@ -194,7 +212,7 @@
       <button type="button" id="export-binary-draft">Export draft</button>
     </div>
     <div class="work-layout">
-      <aside class="work-scene" id="scene-panel" aria-label="Scene Tree"><section id="scene-objects"><h2>Scene Tree</h2><input id="scene-search" type="search" aria-label="Find a scene object" placeholder="Find a scene object"><div id="entity-tree" class="scene-list"></div></section><section id="scene-assets"><h2>CubiBox</h2><div class="asset-tabs" role="group" aria-label="Asset sources"><button type="button" data-assets="store" aria-pressed="true">Store</button><button type="button" data-assets="project" aria-pressed="false">My assets</button><button type="button" data-assets="models" aria-pressed="false">3D Models</button><button type="button" data-assets="ai" aria-pressed="false">AI 3D</button></div><input id="asset-search" type="search" aria-label="Find an asset" placeholder="Find a material"><div id="scene-palette" class="scene-palette"></div><p id="palette-help" class="palette-help"></p></section></aside>
+      <aside class="work-scene" id="scene-panel" aria-label="Scene Tree"><section id="scene-objects"><h2>Scene Tree</h2><input id="scene-search" type="search" aria-label="Find a scene object" placeholder="Find a scene object"><div id="entity-tree" class="scene-list"></div></section><section id="scene-assets"><h2>CubiBox</h2><a class="hub-open-store" href="/store" data-route="store">Browse CubiBox Store ↗</a><div class="asset-tabs" role="group" aria-label="Asset sources"><button type="button" data-assets="store" aria-pressed="true">Store</button><button type="button" data-assets="project" aria-pressed="false">My assets</button><button type="button" data-assets="models" aria-pressed="false">3D Models</button><button type="button" data-assets="ai" aria-pressed="false">AI 3D</button></div><input id="asset-search" type="search" aria-label="Find an asset" placeholder="Find a material"><div id="scene-palette" class="scene-palette"></div><p id="palette-help" class="palette-help"></p></section></aside>
       <section class="work-view" aria-label="Game viewport">
         <div class="transform-bar" aria-label="Object tools"><div class="transform-modes" role="group" aria-label="Transform mode"><button type="button" data-transform="select" aria-keyshortcuts="Q" aria-pressed="true">Select <kbd>Q</kbd></button><button type="button" data-transform="move" aria-keyshortcuts="W" aria-pressed="false">Move <kbd>W</kbd></button><button type="button" data-transform="rotate" aria-keyshortcuts="E" aria-pressed="false">Rotate <kbd>E</kbd></button><button type="button" data-transform="scale" aria-keyshortcuts="R" aria-pressed="false">Scale <kbd>R</kbd></button></div><button id="transform-values" type="button">Values…</button><button id="cubitool-import" type="button" title="Attach a GLB to the selected piece">Cubitool · Import GLB</button><input id="cubitool-file" type="file" accept=".glb,model/gltf-binary" hidden><p id="transform-feedback" role="status"></p></div>
         <div class="viewport-stage" id="viewport-stage"><div id="agent-world" class="agent-world"></div>
@@ -259,7 +277,6 @@
       <form id="import-source"><label>Source name<input id="import-title" required maxlength="80"></label><label>Reference link (optional)<input id="import-url" type="url" placeholder="https://" maxlength="500"></label><label>Rules and controls<textarea id="import-rules" required rows="4" maxlength="6000" placeholder="Describe legal moves, the objective and how the original game ends."></textarea></label><button class="studio-primary" type="submit">Use source</button></form>
     </section>
     <section id="template-dialog" hidden><button type="button" data-template="Create a turn-based 3D route puzzle with multiple elevations, a collectible and a locked path.">Route puzzle brief</button><button type="button" data-template="Create a 3D cargo puzzle with ramps and goal pads. Pushing crates into the wrong corner should block progress.">Cargo puzzle brief</button></section>
-    <section id="publish-dialog" hidden><p class="library-intro">Add this game to Community in this browser.</p><div class="publish-preview"><div id="publish-cover" class="publish-cover" aria-hidden="true"></div><div><p class="work-kicker accent">Project preview</p><h3 id="publish-title"></h3><p id="publish-objective"></p></div></div><div class="publish-actions"><button type="button" id="cancel-publish">Cancel</button><button type="button" class="studio-primary" id="publish-game">→ Publish game</button></div></section>
     <section id="tool-dialog" hidden><form id="tool-form" class="tool-form"><p id="tool-description" class="library-intro"></p><div id="tool-fields"></div><button type="submit" class="studio-primary">Preview change</button></form></section>
     <section id="connections-dialog" hidden><p id="connection-status" class="library-intro"></p></section>
     <p id="import-feedback" class="studio-feedback" role="status"></p>

@@ -1,3 +1,20 @@
+Studio gameplay source packages
+The full code license accompanies each project inside catalog-sources.
+
+Button Is Pet Cat — MIT code
+Copyright (c) 2020 Albin Bernhardsson
+https://github.com/Chainsawkitten/GMTK2020
+
+Unleashed — MIT code, Lua section of the original cartridge
+Copyright (c) 2023 Julio Ernesto Rodríguez Cabañas
+https://github.com/ernestoyaquello/Pico8-Unleashed
+
+Town TD — MIT code, no graphics or audio included
+Michée Kosga
+https://micheekosga.itch.io/town-td
+https://github.com/sessokosga/Town-TD
+
+
 Sora variable font
 https://github.com/sora-xor/sora-font
 
